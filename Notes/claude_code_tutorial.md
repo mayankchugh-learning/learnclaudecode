@@ -1,6 +1,4 @@
 # Claude Code — Complete Beginner's Guide
-### Data Domain Edition · Based on the 7-Hour Masterclass
-
 ---
 
 ## Table of Contents
@@ -703,5 +701,5 @@ handling, same variable naming conventions.
 
 ---
 
-*Tutorial based on the 7-hour Claude Code Masterclass (Data Domain Edition) by AnishLamba*  
+*Tutorial based on the Claude Code *  
 *Official documentation: [docs.anthropic.com](https://docs.anthropic.com)*
