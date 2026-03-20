@@ -1,0 +1,28 @@
+2026-03-20 02:26:38 - INFO - ============================================================
+2026-03-20 02:26:38 - INFO - Starting API data fetch process
+2026-03-20 02:26:38 - INFO - Timestamp: 2026-03-20_02-26-38
+2026-03-20 02:26:38 - INFO - Number of URLs to fetch: 6
+2026-03-20 02:26:38 - INFO - ============================================================
+2026-03-20 02:26:38 - INFO - Data directory created: .claude\skills\fetchAPI\data\2026-03-20_02-26-38
+2026-03-20 02:26:38 - INFO - Starting async fetch operations...
+2026-03-20 02:26:39 - INFO - [SUCCESS] dim_customer.csv from https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_customer.csv
+2026-03-20 02:26:39 - INFO -   Saved to: .claude\skills\fetchAPI\data\2026-03-20_02-26-38\dim_customer.csv
+2026-03-20 02:26:39 - INFO - [SUCCESS] dim_store.csv from https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_store.csv
+2026-03-20 02:26:39 - INFO -   Saved to: .claude\skills\fetchAPI\data\2026-03-20_02-26-38\dim_store.csv
+2026-03-20 02:26:39 - INFO - [SUCCESS] dim_date.csv from https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_date.csv
+2026-03-20 02:26:39 - INFO -   Saved to: .claude\skills\fetchAPI\data\2026-03-20_02-26-38\dim_date.csv
+2026-03-20 02:26:39 - INFO - [SUCCESS] dim_product.csv from https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/dim_product.csv
+2026-03-20 02:26:39 - INFO -   Saved to: .claude\skills\fetchAPI\data\2026-03-20_02-26-38\dim_product.csv
+2026-03-20 02:26:39 - INFO - [SUCCESS] fact_sales.csv from https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_sales.csv
+2026-03-20 02:26:39 - INFO -   Saved to: .claude\skills\fetchAPI\data\2026-03-20_02-26-38\fact_sales.csv
+2026-03-20 02:26:39 - INFO - [SUCCESS] fact_returns.csv from https://raw.githubusercontent.com/anshlambagit/AnshLambaYoutube/refs/heads/main/DBT_Masterclass/fact_returns.csv
+2026-03-20 02:26:39 - INFO -   Saved to: .claude\skills\fetchAPI\data\2026-03-20_02-26-38\fact_returns.csv
+2026-03-20 02:26:39 - INFO - ============================================================
+2026-03-20 02:26:39 - INFO - SUMMARY
+2026-03-20 02:26:39 - INFO - ============================================================
+2026-03-20 02:26:39 - INFO - Total URLs processed: 6
+2026-03-20 02:26:39 - INFO - Successful: 6
+2026-03-20 02:26:39 - INFO - Failed: 0
+2026-03-20 02:26:39 - INFO - Data directory: .claude\skills\fetchAPI\data\2026-03-20_02-26-38
+2026-03-20 02:26:39 - INFO - Log directory: .claude\skills\fetchAPI\logs\2026-03-20_02-26-38
+2026-03-20 02:26:39 - INFO - ============================================================

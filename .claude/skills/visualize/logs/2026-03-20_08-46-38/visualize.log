@@ -1,0 +1,31 @@
+2026-03-20 08:46:38,786 - INFO - Loading data from: c:\githunb\Claude\learnClaudeCode\.claude\skills\fetchAPI\data\2026-03-20_02-26-38
+2026-03-20 08:46:38,791 - INFO - Successfully loaded dim_customer.csv
+2026-03-20 08:46:38,792 - INFO - Successfully loaded dim_date.csv
+2026-03-20 08:46:38,794 - INFO - Successfully loaded dim_product.csv
+2026-03-20 08:46:38,796 - INFO - Successfully loaded dim_store.csv
+2026-03-20 08:46:38,808 - INFO - Successfully loaded fact_sales.csv
+2026-03-20 08:46:38,809 - INFO - Successfully loaded fact_returns.csv
+2026-03-20 08:46:38,809 - INFO - All data loaded successfully!
+2026-03-20 08:46:38,809 - INFO - Sales records: 7173
+2026-03-20 08:46:38,810 - INFO - Returns records: 215
+2026-03-20 08:46:38,849 - INFO - === Building KPIs ===
+2026-03-20 08:46:38,852 - INFO - Total Sales: $904975.10
+2026-03-20 08:46:38,852 - INFO - Total Returns: $27259.78
+2026-03-20 08:46:38,852 - INFO - Net Sales: $877715.32
+2026-03-20 08:46:38,852 - INFO - Average Sales per Store: $126.17
+2026-03-20 08:46:38,852 - INFO - Average Sales per Product: $103.43
+2026-03-20 08:46:38,852 - INFO - Average Sales per Customer: $126.33
+2026-03-20 08:46:38,852 - INFO - Creating Sales Trend Over Time...
+2026-03-20 08:46:39,134 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-20 08:46:39,138 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-20 08:46:40,293 - INFO - Creating Sales by Store...
+2026-03-20 08:46:40,881 - INFO - Creating Sales by Product...
+2026-03-20 08:46:41,407 - INFO - Creating Sales by Customer...
+2026-03-20 08:46:41,896 - INFO - Creating Returns Trend Over Time...
+2026-03-20 08:46:42,079 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-20 08:46:42,084 - INFO - Using categorical units to plot a list of strings that are all parsable as floats or dates. If these strings should be plotted as numbers, cast to the appropriate data type before plotting.
+2026-03-20 08:46:43,155 - INFO - Creating Returns by Store...
+2026-03-20 08:46:43,704 - INFO - Creating Returns by Product...
+2026-03-20 08:46:44,237 - INFO - Creating Returns by Customer...
+2026-03-20 08:46:44,709 - INFO - [OK] All visualizations saved to c:\githunb\Claude\learnClaudeCode\.claude\skills\visualize\visualizations
+2026-03-20 08:46:44,709 - INFO - [OK] Visualization complete!
